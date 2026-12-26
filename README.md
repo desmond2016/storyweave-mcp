@@ -41,7 +41,7 @@ The live server currently exposes **18 tools**: 12 read tools and 6 write tools.
 | Tool | What it does |
 | --- | --- |
 | `list_projects` | Lists your non-archived projects (summaries only; no outline, plan, or manuscript text). |
-| `get_project` | Reads one non-archived project. The premise is returned in pages. |
+| `get_project` | Reads one non-archived project and returns its saved foundation fields. The premise is returned in pages. |
 | `get_outline` | Reads the current saved outline, in pages. |
 | `get_chapter_plan` | Reads the current saved chapter plan, in pages. |
 | `get_plan_job` | Reads the pending or running chapter-planning job, if any. This is not manuscript generation progress. |
