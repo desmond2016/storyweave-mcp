@@ -1,6 +1,6 @@
 # StoryWeave MCP
 
-[English](./README.md)
+[English](./README.md) · [连接与连续性指南（英文）](./GUIDE.md)
 
 **把你的 AI 助手连接到你自己的 StoryWeave 项目。**
 
@@ -161,6 +161,7 @@ WorkBuddy（个人版）支持自定义连接器。可以在 **连接器 → 自
 
 ## 相关链接
 
+- 连接与连续性指南（英文）：[GUIDE.md](./GUIDE.md)
 - StoryWeave（简体中文）：https://story-weave.online/landing/
 - StoryWeave（English）：https://story-weave.online/en/landing/
 - 问题反馈与功能建议：请在本仓库的 Issues 中提交。

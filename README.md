@@ -1,6 +1,6 @@
 # StoryWeave MCP
 
-[简体中文](./README.zh-CN.md)
+[简体中文](./README.zh-CN.md) · [Connection and continuity guide](./GUIDE.md)
 
 **Connect your AI assistant to your own StoryWeave projects.**
 
@@ -161,6 +161,7 @@ Ask your assistant: *"Use StoryWeave to check the current connection, then list 
 
 ## Links
 
+- Connection and continuity guide: [GUIDE.md](./GUIDE.md)
 - StoryWeave (English): https://story-weave.online/en/landing/
 - StoryWeave (简体中文): https://story-weave.online/landing/
 - Bug reports and feature requests: open an Issue in this repository (Issues tab).
